@@ -1,0 +1,27 @@
+/* cpecontainers brand tokens, version 1.1.0. The values printed on the
+   brand sheet are canonical; the sheet's pixels are not. */
+:root {
+  --cpecontainers-primary-500: #E53935;
+  --cpecontainers-primary-600: #C62828;
+  --cpecontainers-primary-700: #9B1C1C;
+  --cpecontainers-neutral-900: #111111;
+  --cpecontainers-neutral-700: #333333;
+  --cpecontainers-neutral-500: #6B7280;
+  --cpecontainers-neutral-200: #E5E7EB;
+  --cpecontainers-neutral-0: #FFFFFF;
+  --cpecontainers-semantic-success: #22C55E;
+  --cpecontainers-semantic-info: #2563EB;
+  --cpecontainers-semantic-warning: #F59E0B;
+  --cpecontainers-semantic-accent: #7C3AED;
+  --cpecontainers-font-family: Inter, system-ui, sans-serif;
+  --cpecontainers-font-weight-light: 300;
+  --cpecontainers-font-weight-regular: 400;
+  --cpecontainers-font-weight-medium: 500;
+  --cpecontainers-font-weight-semibold: 600;
+  --cpecontainers-font-weight-bold: 700;
+  --cpecontainers-font-weight-extrabold: 800;
+  /* The red the logo artwork is actually drawn in. Use it for a field
+     the square icon sits on, so no seam shows. Everything else uses
+     primary-500. */
+  --cpecontainers-logo-red: #DA211F;
+}
